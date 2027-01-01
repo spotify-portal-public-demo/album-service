@@ -1,4 +1,4 @@
-FROM amazoncorretto:21-alpine
+FROM eclipse-temurin:26-jre-alpine
 ENTRYPOINT ["/usr/bin/album-service.sh"]
 
 COPY album-service.sh /usr/bin/album-service.sh
